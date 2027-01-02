@@ -1,5 +1,5 @@
 {
-  "current": 19,
+  "current": 11,
   "asked": [
     29,
     23,
@@ -12,10 +12,11 @@
     5,
     20,
     12,
-    16
+    16,
+    19
   ],
   "tried": {},
-  "since": "2027-01-01T07:28:49.347Z",
+  "since": "2027-01-02T06:56:42.231Z",
   "leaderboard": {
     "anuragaffection": 3
   },
